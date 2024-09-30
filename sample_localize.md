@@ -1,8 +1,8 @@
-[docs](https://github.com/south-coast-science/docs/wiki) > 
-[software repositories](https://github.com/south-coast-science/docs/wiki/Software-repositories) > 
-[scs_analysis](https://github.com/south-coast-science/scs_analysis/wiki) > 
-[commands](https://github.com/south-coast-science/scs_analysis/wiki/=-Commands) > 
-[time](https://github.com/south-coast-science/scs_analysis/wiki/=-Commands#time)
+[docs](https://github.com/bruno-beloff/docs/wiki) > 
+[software repositories](https://github.com/bruno-beloff/docs/wiki/Software-repositories) > 
+[scs_analysis](https://github.com/bruno-beloff/scs_analysis/wiki) > 
+[commands](https://github.com/bruno-beloff/scs_analysis/wiki/=-Commands) > 
+[time](https://github.com/bruno-beloff/scs_analysis/wiki/=-Commands#time)
 ***
 
 
@@ -47,6 +47,6 @@ aws_topic_history.py -s 2023-03-26T00:50:00Z -e 2023-03-26T01:10:00Z south-coast
 [scs_analysis/sample_time_shift](sample_time_shift)  
 
 #### RESOURCES
-[Data formats](https://github.com/south-coast-science/scs_dev/wiki/3:-Data-formats)  
+[Data formats](https://github.com/bruno-beloff/scs_dev/wiki/3:-Data-formats)  
 [ISO_8601](https://en.wikipedia.org/wiki/ISO_8601)  
 [World Timezone Definitions for Python](http://pytz.sourceforge.net)  

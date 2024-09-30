@@ -1,5 +1,5 @@
-[docs](https://github.com/south-coast-science/docs/wiki) > 
-[software repositories](https://github.com/south-coast-science/docs/wiki/Software-repositories)
+[docs](https://github.com/bruno-beloff/docs/wiki) > 
+[software repositories](https://github.com/bruno-beloff/docs/wiki/Software-repositories)
 ***
 
 
@@ -12,7 +12,7 @@ The scs_analysis package provides a collection of utilities for data subscriptio
 The package is primarily intended for use in a command-line environment, either on a laptop computer, or on a device such as a Raspberry Pi - in the latter case, this package enables such a device to act as both a data producer and a data consumer.
 
 #### Structure
-The design of the scs_analysis package aims to minimise original functionality - in almost all cases, scripts make use of functions that are built into the [scs_core](https://github.com/south-coast-science/scs_core) package, on which it depends. The package therefore provides guidance on how to deploy the same functionality in the cloud.
+The design of the scs_analysis package aims to minimise original functionality - in almost all cases, scripts make use of functions that are built into the [scs_core](https://github.com/bruno-beloff/scs_core) package, on which it depends. The package therefore provides guidance on how to deploy the same functionality in the cloud.
 
 #### Requirements
 As with all Unix command-line utilities, the scripts in scs_analysis anticipate the availability of the pipe "|" function, to direct the output of one command to the input of the next. For best results, the scripts require either a Unix shell environment, or the Windows 10 Unix emulator.

@@ -1,8 +1,8 @@
-[docs](https://github.com/south-coast-science/docs/wiki) > 
-[software repositories](https://github.com/south-coast-science/docs/wiki/Software-repositories) > 
-[scs_analysis](https://github.com/south-coast-science/scs_analysis/wiki) > 
-[commands](https://github.com/south-coast-science/scs_analysis/wiki/=-Commands) > 
-[authentication](https://github.com/south-coast-science/scs_analysis/wiki/=-Commands#authentication)
+[docs](https://github.com/bruno-beloff/docs/wiki) > 
+[software repositories](https://github.com/bruno-beloff/docs/wiki/Software-repositories) > 
+[scs_analysis](https://github.com/bruno-beloff/scs_analysis/wiki) > 
+[commands](https://github.com/bruno-beloff/scs_analysis/wiki/=-Commands) > 
+[authentication](https://github.com/bruno-beloff/scs_analysis/wiki/=-Commands#authentication)
 ***
 
 
@@ -52,4 +52,4 @@ cognito_user_credentials.py [{ -l | [-c CREDENTIALS] [{ -s | -p | -t | -d }] }] 
 [scs_analysis/cognito_user_identity](cognito_user_identity)  
 
 #### RESOURCES
-[2: Security](https://github.com/south-coast-science/scs_analysis/wiki/2:-Security)
+[2: Security](https://github.com/bruno-beloff/scs_analysis/wiki/2:-Security)

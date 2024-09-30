@@ -1,8 +1,8 @@
-[docs](https://github.com/south-coast-science/docs/wiki) > 
-[software repositories](https://github.com/south-coast-science/docs/wiki/Software-repositories) > 
-[scs_analysis](https://github.com/south-coast-science/scs_analysis/wiki) > 
-[commands](https://github.com/south-coast-science/scs_analysis/wiki/=-Commands) > 
-[time](https://github.com/south-coast-science/scs_analysis/wiki/=-Commands#time)
+[docs](https://github.com/bruno-beloff/docs/wiki) > 
+[software repositories](https://github.com/bruno-beloff/docs/wiki/Software-repositories) > 
+[scs_analysis](https://github.com/bruno-beloff/scs_analysis/wiki) > 
+[commands](https://github.com/bruno-beloff/scs_analysis/wiki/=-Commands) > 
+[time](https://github.com/bruno-beloff/scs_analysis/wiki/=-Commands#time)
 ***
 
 
@@ -69,7 +69,7 @@ csv_reader.py 15_min_Praxis_LHR2.csv -l10 | sample_iso_8601.py -v -f DD/MM/YYYY 
 [scs_analysis/sample_timezone](sample_time_shift)  
 
 #### RESOURCES
-[Data formats](https://github.com/south-coast-science/data-formats/wiki)  
+[Data formats](https://github.com/bruno-beloff/data-formats/wiki)  
 [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)  
   
 https://docs.microsoft.com/en-us/dotnet/api/system.datetime.tooadate?view=netframework-4.8  

@@ -1,8 +1,8 @@
-[docs](https://github.com/south-coast-science/docs/wiki) > 
-[software repositories](https://github.com/south-coast-science/docs/wiki/Software-repositories) > 
-[scs_analysis](https://github.com/south-coast-science/scs_analysis/wiki) > 
-[commands](https://github.com/south-coast-science/scs_analysis/wiki/=-Commands) > 
-[filtering and aggregating data](https://github.com/south-coast-science/scs_analysis/wiki/=-Commands#filtering-and-aggregating-data)
+[docs](https://github.com/bruno-beloff/docs/wiki) > 
+[software repositories](https://github.com/bruno-beloff/docs/wiki/Software-repositories) > 
+[scs_analysis](https://github.com/bruno-beloff/scs_analysis/wiki) > 
+[commands](https://github.com/bruno-beloff/scs_analysis/wiki/=-Commands) > 
+[filtering and aggregating data](https://github.com/bruno-beloff/scs_analysis/wiki/=-Commands#filtering-and-aggregating-data)
 ***
 
 
@@ -54,7 +54,7 @@ csv_reader.py joined_2019-02.csv | sample_concentration.py -v NO2 ref.val.NO2.dn
 "sht": {"hmd": 67.6, "tmp": 13.1}}}, "ref": {"val": {"NO2": {"units": "ugm-3", "dns": 51, "cnc": 26.0}}}}
 
 #### RESOURCES
-[Data formats](https://github.com/south-coast-science/data-formats/wiki)  
+[Data formats](https://github.com/bruno-beloff/data-formats/wiki)  
   
-[scs_core/src/scs_core/gas/gas.py](https://github.com/south-coast-science/scs_core/blob/develop/src/scs_core/gas/gas.py)  
+[scs_core/src/scs_core/gas/gas.py](https://github.com/bruno-beloff/scs_core/blob/develop/src/scs_core/gas/gas.py)  
 http://www.apis.ac.uk/unit-conversion

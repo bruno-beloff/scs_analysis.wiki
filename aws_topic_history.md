@@ -1,8 +1,8 @@
-[docs](https://github.com/south-coast-science/docs/wiki) > 
-[software repositories](https://github.com/south-coast-science/docs/wiki/Software-repositories) > 
-[scs_analysis](https://github.com/south-coast-science/scs_analysis/wiki) > 
-[commands](https://github.com/south-coast-science/scs_analysis/wiki/=-Commands) > 
-[retrieving historic data](https://github.com/south-coast-science/scs_analysis/wiki/=-Commands#retrieving-historic-data)
+[docs](https://github.com/bruno-beloff/docs/wiki) > 
+[software repositories](https://github.com/bruno-beloff/docs/wiki/Software-repositories) > 
+[scs_analysis](https://github.com/bruno-beloff/scs_analysis/wiki) > 
+[commands](https://github.com/bruno-beloff/scs_analysis/wiki/=-Commands) > 
+[retrieving historic data](https://github.com/bruno-beloff/scs_analysis/wiki/=-Commands#retrieving-historic-data)
 ***
 
 
@@ -19,7 +19,7 @@ The --rec-only flag causes only the rec fields on the documents to be returned. 
 
 Note that no check is made for the existence of the topic - if the topic does not exist, then no error is raised and no data is returned.
 
-Information on the cloud service used by this utility is at the [data API wiki](https://github.com/south-coast-science/scs-api-docs/wiki).
+Information on the cloud service used by this utility is at the [data API wiki](https://github.com/bruno-beloff/scs-api-docs/wiki).
 
 The --credentials flag is only required where the user wishes to store multiple identities. Setting the credentials is done interactively using the command line interface.
 
@@ -65,10 +65,10 @@ With -w flag:
 [scs_analysis/cognito_user_credentials](cognito_user_credentials)  
 
 #### RESOURCES
-[2: Security](https://github.com/south-coast-science/scs_analysis/wiki/2:-Security)
+[2: Security](https://github.com/bruno-beloff/scs_analysis/wiki/2:-Security)
   
-[Data API](https://github.com/south-coast-science/data-api/wiki)  
-[Data dashboard](https://github.com/south-coast-science/docs/wiki/Data-dashboard)  
-[Data formats](https://github.com/south-coast-science/data-formats/wiki)  
+[Data API](https://github.com/bruno-beloff/data-api/wiki)  
+[Data dashboard](https://github.com/bruno-beloff/docs/wiki/Data-dashboard)  
+[Data formats](https://github.com/bruno-beloff/data-formats/wiki)  
 [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)  
 https://github.com/curl/curl  

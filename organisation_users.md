@@ -1,8 +1,8 @@
-[docs](https://github.com/south-coast-science/docs/wiki) > 
-[software repositories](https://github.com/south-coast-science/docs/wiki/Software-repositories) > 
-[scs_analysis](https://github.com/south-coast-science/scs_analysis/wiki) > 
-[commands](https://github.com/south-coast-science/scs_analysis/wiki/=-Commands) > 
-[security relationships](https://github.com/south-coast-science/scs_analysis/wiki/=-Commands#security-relationships)
+[docs](https://github.com/bruno-beloff/docs/wiki) > 
+[software repositories](https://github.com/bruno-beloff/docs/wiki/Software-repositories) > 
+[scs_analysis](https://github.com/bruno-beloff/scs_analysis/wiki) > 
+[commands](https://github.com/bruno-beloff/scs_analysis/wiki/=-Commands) > 
+[security relationships](https://github.com/bruno-beloff/scs_analysis/wiki/=-Commands#security-relationships)
 ***
 
 
@@ -64,4 +64,4 @@ organisation_users.py -vi4 -c super -Fe bruno.beloff@southcoastscience.com
 [scs_analysis/cognito_users](cognito_users)  
 
 #### RESOURCES
-[2: Security](https://github.com/south-coast-science/scs_analysis/wiki/2:-Security)
+[2: Security](https://github.com/bruno-beloff/scs_analysis/wiki/2:-Security)

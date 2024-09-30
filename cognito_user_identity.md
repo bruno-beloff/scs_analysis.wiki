@@ -1,8 +1,8 @@
-[docs](https://github.com/south-coast-science/docs/wiki) > 
-[software repositories](https://github.com/south-coast-science/docs/wiki/Software-repositories) > 
-[scs_analysis](https://github.com/south-coast-science/scs_analysis/wiki) > 
-[commands](https://github.com/south-coast-science/scs_analysis/wiki/=-Commands) > 
-[authentication](https://github.com/south-coast-science/scs_analysis/wiki/=-Commands#authentication)
+[docs](https://github.com/bruno-beloff/docs/wiki) > 
+[software repositories](https://github.com/bruno-beloff/docs/wiki/Software-repositories) > 
+[scs_analysis](https://github.com/bruno-beloff/scs_analysis/wiki) > 
+[commands](https://github.com/bruno-beloff/scs_analysis/wiki/=-Commands) > 
+[authentication](https://github.com/bruno-beloff/scs_analysis/wiki/=-Commands#authentication)
 ***
 
 
@@ -54,7 +54,7 @@ cognito_user_identity.py -R -c super
 [scs_analysis/cognito_user_credentials](cognito_user_credentials)
 
 #### RESOURCES
-[2: Security](https://github.com/south-coast-science/scs_analysis/wiki/2:-Security)
+[2: Security](https://github.com/bruno-beloff/scs_analysis/wiki/2:-Security)
 
 [AWS: Signing up and confirming user accounts](https://docs.aws.amazon.com/cognito/latest/developerguide/signing-up-users-in-your-app.html)  
 [AWS: Adding user pool password requirements](https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-policies.html)  

@@ -1,6 +1,6 @@
-[docs](https://github.com/south-coast-science/docs/wiki) > 
-[software repositories](https://github.com/south-coast-science/docs/wiki/Software-repositories) > 
-[scs_analysis](https://github.com/south-coast-science/scs_analysis/wiki)
+[docs](https://github.com/bruno-beloff/docs/wiki) > 
+[software repositories](https://github.com/bruno-beloff/docs/wiki/Software-repositories) > 
+[scs_analysis](https://github.com/bruno-beloff/scs_analysis/wiki)
 ***
 
 ## Language
@@ -30,15 +30,15 @@ Installation can be customised using pip, git and other tools.
 
 ### Required libraries
 Third party libraries should normally be installed using pip3
-* Third party - see [requirements.txt](https://github.com/south-coast-science/scs_analysis/blob/develop/requirements.txt)
-* SCS root: [scs_core](https://github.com/south-coast-science/scs_core)
-* SCS host (macOS, Linux, Windows 10): [scs_host_posix](https://github.com/south-coast-science/scs_host_posix)
+* Third party - see [requirements.txt](https://github.com/bruno-beloff/scs_analysis/blob/develop/requirements.txt)
+* SCS root: [scs_core](https://github.com/bruno-beloff/scs_core)
+* SCS host (macOS, Linux, Windows 10): [scs_host_posix](https://github.com/bruno-beloff/scs_host_posix)
 
 
 ### Branches
 The stable branch of this repository is master. For deployment purposes, use:
 
-    git clone --branch=master https://github.com/south-coast-science/scs_analysis.git
+    git clone --branch=master https://github.com/bruno-beloff/scs_analysis.git
 
 ### Software updates
 The master branches of the scs_analysis and its dependent South Coast Science repositories are periodically updated. Software updates can be retrieved via git pull. To co-ordinate updates to all the South Coast Science packages, run the provided script.
